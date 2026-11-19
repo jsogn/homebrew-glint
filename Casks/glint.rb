@@ -1,6 +1,6 @@
 cask "glint" do
-  version "0.8.3"
-  sha256 "ffdc43e96d56bf41e410bd366a93e81556bc2939042426a15055397266d6d60c"
+  version "0.8.4"
+  sha256 "f233809975b9806ad59e83d208392df0772084679a4f6974a9816aa10b3b7b3d"
 
   url "https://github.com/jsogn/Glint/releases/download/v#{version}/Glint-#{version}-macOS-arm64.dmg"
   name "Glint"
